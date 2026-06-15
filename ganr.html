@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A special message, just for you." />
+  <title>For You, My Love 💕</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Preload fonts for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="bg-ambient" aria-hidden="true"></div>
+  <div class="floating-hearts" aria-hidden="true"></div>
+  <!-- ===========================
+       LOGIN SCREEN
+       =========================== -->
+  <section class="login-screen" id="login-screen">
+    <div class="login-card">
+      <span class="login-icon" aria-hidden="true">💌</span>
+      <h1>Welcome Back</h1>
+      <p class="subtitle">This is only for your eyes…</p>
+      <form id="login-form" autocomplete="off">
+        <div class="form-group">
+          <label for="username">Your Name</label>
+          <input
+            type="text"
+            id="username"
+            placeholder="Your name"
+            readonly
+            tabindex="-1"
+          />
+        </div>
+        <div class="form-group">
+          <label for="password">Secret Key</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter our special date…"
+            required
+            autofocus
+          />
+        </div>
+        <button type="submit" class="btn-login">Unlock My Heart 💗</button>
+      </form>
+      <p class="login-error" aria-live="polite"></p>
+    </div>
+  </section>
+  <!-- ===========================
+       MAIN DASHBOARD
+       =========================== -->
+  <main class="main-content">
+    <!-- Hero / Welcome -->
+    <section class="hero-section">
+      <p class="greeting">Hello, my love</p>
+      <h2>Every Love Story Is Beautiful,<br />But Ours Is My Favorite</h2>
+      <p class="hero-sub">
+        I made this little corner of the internet just for you.
+        Scroll down for some memories, some words from my heart,
+        and a very important question…
+      </p>
+      <div class="divider"></div>
+    </section>
+    <!-- Memory Gallery -->
+    <section class="gallery-section" id="memories">
+      <div class="section-title fade-in-up">
+        <h3>Our Memories</h3>
+        <span>moments I never want to forget</span>
+      </div>
+      <div class="gallery-grid stagger">
+        <!--
+          HOW TO ADD YOUR PHOTOS:
+          Replace the <div class="gallery-placeholder"> with:
+          <img src="photos/your-photo.jpg" alt="Description" />
+          Example:
+          <div class="gallery-item fade-in-up">
+            <img src="photos/first-date.jpg" alt="Our first date" />
+            <div class="overlay"><p>The day it all began ✨</p></div>
+          </div>
+        -->
+        <div class="gallery-item fade-in-up">
+          <div class="gallery-placeholder">
+            <span class="icon">📸</span>
+            <span>Photo 1</span>
+          </div>
+          <div class="overlay"><p></p></div>
+        </div>
+        <div class="gallery-item fade-in-up">
+          <div class="gallery-placeholder">
+            <span class="icon">📸</span>
+            <span>Photo 2</span>
+          </div>
+          <div class="overlay"><p></p></div>
+        </div>
+        <div class="gallery-item fade-in-up">
+          <div class="gallery-placeholder">
+            <span class="icon">📸</span>
+            <span>Photo 3</span>
+          </div>
+          <div class="overlay"><p></p></div>
+        </div>
+        <div class="gallery-item fade-in-up">
+          <div class="gallery-placeholder">
+            <span class="icon">📸</span>
+            <span>Photo 4</span>
+          </div>
+          <div class="overlay"><p></p></div>
+        </div>
+        <div class="gallery-item fade-in-up">
+          <div class="gallery-placeholder">
+            <span class="icon">📸</span>
+            <span>Photo 5</span>
+          </div>
+          <div class="overlay"><p></p></div>
+        </div>
+        <div class="gallery-item fade-in-up">
+          <div class="gallery-placeholder">
+            <span class="icon">📸</span>
+            <span>Photo 6</span>
+          </div>
+          <div class="overlay"><p></p></div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <!-- Love Notes (Flip Cards) -->
+    <section class="notes-section" id="love-notes">
+      <div class="section-title fade-in-up">
+        <h3>Reasons I Love You</h3>
+        <span>tap each card to discover</span>
+      </div>
+      <!-- Cards are populated dynamically from CONFIG in script.js -->
+      <div class="notes-grid stagger"></div>
+    </section>
+    <div class="divider"></div>
+    <!-- The Big Question -->
+    <section class="question-section" id="the-question">
+      <span class="q-emoji" aria-hidden="true">💍</span>
+      <h3>Will You Be Mine Forever?</h3>
+      <p class="q-sub">This is the most important question I've ever asked…</p>
+      <div class="btn-group">
+        <button class="btn-yes" id="btn-yes" aria-label="Yes, I will!">
+          Yes! 💕
+        </button>
+        <button class="btn-no" id="btn-no" aria-label="No">
+          No 😅
+        </button>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>Made with <span class="heart-beat">❤️</span> just for you</p>
+    </footer>
+  </main>
+  <!-- ===========================
+       CELEBRATION OVERLAY
+       =========================== -->
+  <div class="celebration-overlay" id="celebration">
+    <div class="celebration-content">
+      <span class="big-emoji" aria-hidden="true">🎉</span>
+      <h2>She Said Yes!</h2>
+      <p>You've made me the happiest person alive. Here's to forever, together.</p>
+    </div>
+  </div>
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+  <!-- Application Script -->
+  <script src="script.js"></script>
+</body>
+</html>
